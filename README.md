@@ -1,9 +1,5 @@
 # Portafolio Profesional | Luis Stevan Quijano Perilla
 
-![Desarrollador Full-Stack](https://img.shields.io/badge/Perfil-Desarrollador%20Full--Stack%20%7C%20Java-0A66C2?style=for-the-badge)
-![Ubicación](https://img.shields.io/badge/Ubicación-Bogotá%2C%20Colombia-2E7D32?style=for-the-badge)
-![Estado](https://img.shields.io/badge/Disponibilidad-Abierto%20a%20oportunidades-success?style=for-the-badge)
-
 🌐 **Sitio web en vivo:** [stevan1310.github.io/portafolio](https://stevan1310.github.io/portafolio/)
 
 ---
@@ -54,13 +50,3 @@ El portafolio incluye una sección dedicada a demostrar mis habilidades técnica
 * **Programa de Desarrollo Junior Full-Stack / Java** — *Generation Colombia* (En curso)
 * **Tecnología en Desarrollo Informático** — *Universidad ECCI* (En curso)
 * **Técnico en Asistencia Administrativa** — *SENA* (2018 – 2019)
-
----
-
-## ⚙️ Despliegue y Ejecución Local
-
-Si deseas revisar el código o ejecutar este portafolio de manera local:
-
-1. **Clonar el repositorio:**
-   ```bash
-   git clone [https://github.com/stevan1310/portafolio.git](https://github.com/stevan1310/portafolio.git)
