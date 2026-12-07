@@ -50,3 +50,16 @@ El portafolio incluye una sección dedicada a demostrar mis habilidades técnica
 * **Programa de Desarrollo Junior Full-Stack / Java** — *Generation Colombia* (En curso)
 * **Tecnología en Desarrollo Informático** — *Universidad ECCI* (En curso)
 * **Técnico en Asistencia Administrativa** — *SENA* (2018 – 2019)
+  
+---
+
+🤝 Contacto Profesional
+Estoy disponible para procesos de selección, colaboraciones en proyectos de desarrollo de software o consultas técnicas:
+
+Correo electrónico: Stevanquijano41@gmail.com
+
+Teléfono: +57 310 834 4539
+
+GitHub: github.com/stevan1310
+
+LinkedIn: Perfil de LinkedIn (Recuerda pegar aquí el enlace directo a tu perfil)
