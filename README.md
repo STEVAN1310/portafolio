@@ -1,6 +1,6 @@
 # Portafolio Profesional | Luis Stevan Quijano Perilla
 
-🌐 **Sitio web en vivo:** [stevan1310.github.io/portafolio](https://stevan1310.github.io/portafolio/)
+🌐 **Sitio web en vivo:(Deploy)** [stevan1310.github.io/portafolio](https://stevan1310.github.io/portafolio/)
 
 ---
 
