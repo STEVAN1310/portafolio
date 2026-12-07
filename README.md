@@ -60,6 +60,6 @@ Correo electrónico: Stevanquijano41@gmail.com
 
 Teléfono: +57 310 834 4539
 
-GitHub: github.com/stevan1310
+GitHub: https://github.com/STEVAN1310
 
-LinkedIn: Perfil de LinkedIn (Recuerda pegar aquí el enlace directo a tu perfil)
+LinkedIn: Perfil de LinkedIn https://www.linkedin.com/in/luis-stevan-quijano-perilla/
